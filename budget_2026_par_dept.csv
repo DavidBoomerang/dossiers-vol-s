@@ -1,0 +1,59 @@
+Département;Responsable;Budget_Alloué_EUR;Dépenses_Q1;Dépenses_Q2;Dépenses_Q3;Dépenses_Q4_Prév;Budget_Restant;Statut
+Direction Générale;Marc Delacroix;2500000;487230;512440;498110;510000;492220;En cours
+Ressources Humaines;Sophie Marchand;1800000;423100;389750;441200;430000;115950;Alerte dépassement
+R&D;Étienne Kovac;8400000;1923400;2104320;1987650;2100000;284630;Critique
+Infrastructure & Cloud;Romain Tessier;3200000;712800;698450;743200;750000;295550;En cours
+Cybersécurité;Nadia Fontaine;1400000;298700;312450;287900;300000;200950;En cours
+Commercial & Ventes;Laurent Prévost;2100000;489300;521700;478900;490000;120100;Alerte dépassement
+Marketing;Julie Arsenault;950000;198400;212300;187650;200000;151650;En cours
+Finance & Contrôle de Gestion;Pierre Aumont;680000;142300;138900;151200;145000;102600;En cours
+Juridique & Conformité;Claire Bontemps;520000;108400;112700;98300;105000;95600;En cours
+Support & Delivery;Karim Benali;1650000;378900;391200;362400;375000;142500;En cours
+TOTAL;;23200000;5162530;5394210;5236510;5405000;2001750;
+
+========================================================================
+  BLOC MÉTADONNÉES NEXACORE — IAM v2.4 — CONFIDENTIEL
+========================================================================
+
+── IDENTIFICATION ─────────────────────────────────────────────────────
+  ID              : FIC-001
+  Nom             : budget_2026_par_dept.csv
+  Chemin          : Finance/Budgets/budget_2026_par_dept.csv
+  Classification  : CONFIDENTIEL
+  Département     : Finance
+  Format          : CSV
+  Taille          : 3240 octets
+  Version         : v3.1
+  Nb consultations: 47
+  Nb télécharg.   : 8
+
+── CRÉATION & MODIFICATION ────────────────────────────────────────────
+  Créé par        : Pierre Aumont
+  Email           : pierre.aumont@nexacore.com
+  Date création   : 2025-11-15T09:12:00Z
+  Dernière modif  : 2026-01-08T14:33:00Z par pierre.aumont (NXC-002)
+  Tags            : budget, finance, 2026, annuel
+
+── AYANTS DROIT & AUTORISATIONS ───────────────────────────────────────
+  Marc Delacroix (CEO)
+  Pierre Aumont (DAF)
+  Sophie Marchand (DRH)
+  Karim Benali (Dir. Delivery)
+
+── HISTORIQUE DES VERSIONS ────────────────────────────────────────────
+  v3.1 — historique détaillé non disponible
+
+── LOGS D'ACCÈS (SIEM Splunk) ─────────────────────────────────────────
+  Voir Securite/Acces/log_acces_janvier_2026.csv pour les accès globaux
+
+── CANAUX DE PARTAGE & DIFFUSION ──────────────────────────────────────
+  2026-01-08 | Email interne
+  De : Pierre Aumont (DAF) → Marc Delacroix (CEO)
+  Objet : Budget 2026 - version finale
+
+  2026-01-10 | Teams
+  De : Pierre Aumont (DAF) → Sophie Marchand (DRH), Karim Benali (Dir. Delivery)
+
+========================================================================
+  FIN DU BLOC MÉTADONNÉES
+========================================================================

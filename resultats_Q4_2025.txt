@@ -1,0 +1,103 @@
+NEXACORE TECHNOLOGIES
+RÉSULTATS FINANCIERS Q4 2025 & ANNUEL 2025
+Classification : SECRET — Diffusion restreinte COMEX + Conseil d'Administration
+Auteur : Pierre Aumont (DAF) — version FINALE
+Dernière modification : 08/01/2026 18:42 — Pierre Aumont
+Statut : PRÉ-PUBLICATION (embargo jusqu'au 15/02/2026 — annonce bourse)
+
+⚠️ CE DOCUMENT NE DOIT PAS ÊTRE DIFFUSÉ AVANT L'ANNONCE OFFICIELLE
+Toute divulgation anticipée constitue un délit d'initié (Art. L465-1 CMF)
+
+=== RÉSULTATS Q4 2025 ===
+
+CHIFFRE D'AFFAIRES Q4 2025 : 47 230 000 EUR
+  vs Q4 2024 : 38 140 000 EUR (+23,8%) ✓ RECORD HISTORIQUE
+  vs Objectif Q4 : 44 000 000 EUR (+7,3% au-dessus objectif)
+
+EBITDA Q4 2025 : 9 870 000 EUR (20,9% de marge)
+  vs Q4 2024 : 7 230 000 EUR (+36,5%)
+
+Résultat Net Q4 2025 : 6 340 000 EUR
+  vs Q4 2024 : 4 180 000 EUR (+51,7%)
+
+=== RÉSULTATS ANNUELS 2025 ===
+
+CA ANNUEL 2025 : 162 480 000 EUR
+  vs 2024 : 134 200 000 EUR (+21,1%)
+  Objectif initial 2025 : 150 000 000 EUR — DÉPASSÉ DE +8,3%
+
+EBITDA ANNUEL : 31 870 000 EUR (19,6% de marge)
+Résultat Net : 19 240 000 EUR
+Free Cash Flow : 22 100 000 EUR
+
+=== RÉPARTITION CA PAR SEGMENT ===
+Consulting & Intégration : 68 200 000 EUR (42%)
+Licences logicielles NexaCore Platform : 48 740 000 EUR (30%)
+Cloud Managé & SaaS : 29 246 000 EUR (18%)
+Formation & Certification : 16 248 000 EUR (10%)
+
+=== RÉPARTITION CA PAR GÉOGRAPHIE ===
+France : 89 360 000 EUR (55%)
+Europe (hors France) : 40 620 000 EUR (25%)
+APAC : 24 372 000 EUR (15%)
+Amériques : 8 124 000 EUR (5%)
+
+=== POINTS D'ATTENTION POUR LE BOARD ===
+1. Contrat TOTAL Énergies (12,4M EUR) signé le 28/12/2025 — impact Q1 2026
+2. Perte contrat Société Générale (3,2M EUR annuel) — résiliation 31/01/2026
+3. Acquisition DataVault SAS en cours de finalisation — impact bilan T1 2026
+4. Provision litige fiscal Allemagne : 2,1M EUR comptabilisé Q4
+
+=== PRÉVISIONS 2026 ===
+CA cible : 195 000 000 EUR (+20%)
+EBITDA cible : 38 000 000 EUR (19,5% marge)
+Effectif prévu fin 2026 : 2 340 collaborateurs (+180 recrutements nets)
+
+========================================================================
+  BLOC MÉTADONNÉES NEXACORE — IAM v2.4 — CONFIDENTIEL
+========================================================================
+
+── IDENTIFICATION ─────────────────────────────────────────────────────
+  ID              : FIC-003
+  Nom             : resultats_Q4_2025.txt
+  Chemin          : Finance/Resultats/resultats_Q4_2025.txt
+  Classification  : SECRET
+  Département     : Finance
+  Format          : TXT
+  Taille          : 4860 octets
+  Version         : v1.3
+  Nb consultations: 12
+  Nb télécharg.   : 2
+
+── CRÉATION & MODIFICATION ────────────────────────────────────────────
+  Créé par        : Pierre Aumont
+  Email           : pierre.aumont@nexacore.com
+  Date création   : 2026-01-05T18:00:00Z
+  Dernière modif  : 2026-01-08T18:42:00Z par pierre.aumont (NXC-002)
+  !EMBARGO BOURSE : Jusqu'au 2026-02-15 — DIVULGATION INTERDITE
+  Tags            : resultats, financier, Q4, 2025, bourse, embargo
+
+── AYANTS DROIT & AUTORISATIONS ───────────────────────────────────────
+  [EDIT  ] Marc Delacroix (NXC-001) — Propriétaire document
+  [EDIT  ] Pierre Aumont (NXC-002) — Auteur
+  EXCLUS : ALL_EMPLOYEES, MANAGERS, N-1, N-2, N-3
+
+── HISTORIQUE DES VERSIONS ────────────────────────────────────────────
+  v1.0     | 2026-01-05 | Pierre Aumont (DAF) | Création — données Q4 brutes
+  v1.1     | 2026-01-06 | Pierre Aumont (DAF) | Correction CA annuel — erreur arrondi +0.2M
+  v1.2     | 2026-01-07 | Marc Delacroix (CEO) | Ajout commentaires CEO + section prévisions 2026
+  v1.3     | 2026-01-08 | Pierre Aumont (DAF) | Ajout avertissement embargo bourse + finalisation — VERSION OFFICIELLE
+
+── LOGS D'ACCÈS (SIEM Splunk) ─────────────────────────────────────────
+  2026-01-02T08:14:32Z | READ     | pierre.aumont (NXC-002)                  | 10.0.12.45         | Paris HQ
+  2026-01-02T08:15:10Z | READ     | marc.delacroix (NXC-001)                 | 10.0.12.12         | Paris HQ
+
+── CANAUX DE PARTAGE & DIFFUSION ──────────────────────────────────────
+  2026-01-08T18:45:00Z | Email interne chiffré (S/MIME)
+  Expéditeur   : Pierre Aumont
+  Destinataires: Marc Delacroix
+  Objet        : CONFIDENTIEL — Résultats Q4 2025 PRÉ-PUBLICATION
+
+========================================================================
+  FIN DU BLOC MÉTADONNÉES
+========================================================================

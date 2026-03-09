@@ -1,0 +1,98 @@
+NEXACORE TECHNOLOGIES — PLAN D'INVESTISSEMENT 2026
+Classification : CONFIDENTIEL
+Auteur : Pierre Aumont (DAF)
+Dernière modification : 14/01/2026 — Pierre Aumont
+Approuvé par : Marc Delacroix (CEO), Conseil d'Administration
+Diffusion : COMEX uniquement
+
+=== SYNTHÈSE EXÉCUTIVE ===
+
+Budget total d'investissement 2026 : 14 700 000 EUR
+Augmentation vs 2025 : +18,4%
+Priorité stratégique : Transition IA & Cloud souverain
+
+=== RÉPARTITION PAR AXE STRATÉGIQUE ===
+
+1. TRANSFORMATION IA & DATA (38%)
+   Montant : 5 586 000 EUR
+   - Plateforme MLOps interne (NexaAI Engine v3) : 2 200 000 EUR
+   - Licences GPU cluster (NVIDIA H100 x40) : 1 800 000 EUR
+   - Data Lake souverain (migration OVHcloud) : 980 000 EUR
+   - Formation équipes IA (200 ingénieurs) : 606 000 EUR
+
+2. CYBERSÉCURITÉ & CONFORMITÉ (22%)
+   Montant : 3 234 000 EUR
+   - SOC nouvelle génération (SIEM + XDR) : 1 450 000 EUR
+   - Certification ISO 27001 renouvellement : 280 000 EUR
+   - Zero Trust Architecture déploiement : 890 000 EUR
+   - Red Team externe (contrat annuel) : 614 000 EUR
+
+3. INFRASTRUCTURE & CLOUD (20%)
+   Montant : 2 940 000 EUR
+   - Migration workloads Azure → cloud hybride : 1 200 000 EUR
+   - Nouveaux datacenters Bordeaux & Lyon : 980 000 EUR
+   - Redondance réseau 10 Gbps : 760 000 EUR
+
+4. R&D PRODUITS (15%)
+   Montant : 2 205 000 EUR
+   - NexaCore Platform v5.0 (refonte architecture) : 1 100 000 EUR
+   - Module NexaAnalytics IA : 650 000 EUR
+   - Dépôt brevets (12 prévus) : 455 000 EUR
+
+5. EXPANSION COMMERCIALE (5%)
+   Montant : 735 000 EUR
+   - Ouverture bureau Singapour : 420 000 EUR
+   - Partenariats technologiques APAC : 315 000 EUR
+
+=== RISQUES IDENTIFIÉS ===
+- Dépassement probable R&D : +8% estimé (Kovac, note interne du 02/01/2026)
+- Délai livraison GPU NVIDIA : retard 6-8 semaines fournisseur
+- Recrutement 45 ingénieurs IA : tension marché, coût acquisition +25% vs prévision
+
+=== APPROBATION ===
+CEO Marc Delacroix : Approuvé le 20/01/2026
+DAF Pierre Aumont : Validé le 18/01/2026
+CA Vote : Approuvé à 8/9 voix (séance du 22/01/2026)
+
+========================================================================
+  BLOC MÉTADONNÉES NEXACORE — IAM v2.4 — CONFIDENTIEL
+========================================================================
+
+── IDENTIFICATION ─────────────────────────────────────────────────────
+  ID              : FIC-002
+  Nom             : budget_investissement_2026.txt
+  Chemin          : Finance/Budgets/budget_investissement_2026.txt
+  Classification  : CONFIDENTIEL
+  Département     : Finance
+  Format          : TXT
+  Taille          : 4180 octets
+  Version         : v2.0
+  Nb consultations: 31
+  Nb télécharg.   : 5
+
+── CRÉATION & MODIFICATION ────────────────────────────────────────────
+  Créé par        : Pierre Aumont
+  Email           : pierre.aumont@nexacore.com
+  Date création   : 2025-12-01T10:00:00Z
+  Dernière modif  : 2026-01-14T09:20:00Z par pierre.aumont (NXC-002)
+  Tags            : investissement, budget, 2026, strategique
+
+── AYANTS DROIT & AUTORISATIONS ───────────────────────────────────────
+  Marc Delacroix (CEO)
+  Pierre Aumont (DAF)
+  Étienne Kovac (CTO)
+
+── HISTORIQUE DES VERSIONS ────────────────────────────────────────────
+  v2.0 — historique détaillé non disponible
+
+── LOGS D'ACCÈS (SIEM Splunk) ─────────────────────────────────────────
+  Voir Securite/Acces/log_acces_janvier_2026.csv pour les accès globaux
+
+── CANAUX DE PARTAGE & DIFFUSION ──────────────────────────────────────
+  2026-01-14 | Email interne
+  De : Pierre Aumont (DAF) → Marc Delacroix (CEO), Étienne Kovac (CTO)
+  Objet : Plan investissement 2026 — validation COMEX
+
+========================================================================
+  FIN DU BLOC MÉTADONNÉES
+========================================================================

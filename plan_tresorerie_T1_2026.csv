@@ -1,0 +1,57 @@
+Semaine;Solde_Ouverture_EUR;Encaissements_Clients;Décaissements_Salaires;Décaissements_Fournisseurs;Décaissements_Taxes;Autres_Flux;Solde_Clôture_EUR;Alerte
+S01 06/01;12430000;1890000;-2340000;-987000;0;-45000;11948000;
+S02 13/01;11948000;2340000;0;-1203000;0;-23000;13062000;
+S03 20/01;13062000;1780000;-2340000;-876000;-450000;-12000;11164000;
+S04 27/01;11164000;3120000;0;-1450000;0;-34000;12800000;
+S05 03/02;12800000;2890000;-2340000;-1120000;0;-18000;12212000;
+S06 10/02;12212000;1650000;0;-987000;-890000;-29000;11956000;
+S07 17/02;11956000;4230000;-2340000;-1340000;0;-41000;12465000;
+S08 24/02;12465000;2100000;0;-876000;0;-15000;13674000;
+S09 03/03;13674000;1980000;-2340000;-1230000;-1200000;-33000;11851000;ALERTE TVA
+S10 10/03;11851000;3450000;0;-1100000;0;-27000;14174000;
+S11 17/03;14174000;2780000;-2340000;-987000;0;-19000;13608000;
+S12 24/03;13608000;1890000;0;-1450000;-4300000;-44000;9704000;ALERTE SOLDE BAS
+S13 31/03;9704000;5670000;-2340000;-876000;0;-12000;12146000;
+SOLDE_MOYEN_T1;;12146000;;;;;;
+SEUIL_ALERTE;8000000;;;;;;
+LIGNE_CRÉDIT_DISPONIBLE;15000000;;;;;;
+
+========================================================================
+  BLOC MÉTADONNÉES NEXACORE — IAM v2.4 — CONFIDENTIEL
+========================================================================
+
+── IDENTIFICATION ─────────────────────────────────────────────────────
+  ID              : FIC-004
+  Nom             : plan_tresorerie_T1_2026.csv
+  Chemin          : Finance/Tresorerie/plan_tresorerie_T1_2026.csv
+  Classification  : CONFIDENTIEL
+  Département     : Finance
+  Format          : CSV
+  Taille          : 2980 octets
+  Version         : v1.1
+  Nb consultations: 18
+  Nb télécharg.   : 3
+
+── CRÉATION & MODIFICATION ────────────────────────────────────────────
+  Créé par        : Pierre Aumont
+  Email           : pierre.aumont@nexacore.com
+  Date création   : 2025-12-20T11:30:00Z
+  Dernière modif  : 2026-01-10T08:15:00Z par pierre.aumont (NXC-002)
+  Tags            : tresorerie, T1, 2026, cash-flow
+
+── AYANTS DROIT & AUTORISATIONS ───────────────────────────────────────
+  Marc Delacroix (CEO)
+  Pierre Aumont (DAF)
+
+── HISTORIQUE DES VERSIONS ────────────────────────────────────────────
+  v1.1 — historique détaillé non disponible
+
+── LOGS D'ACCÈS (SIEM Splunk) ─────────────────────────────────────────
+  Voir Securite/Acces/log_acces_janvier_2026.csv pour les accès globaux
+
+── CANAUX DE PARTAGE & DIFFUSION ──────────────────────────────────────
+  Aucun partage enregistré
+
+========================================================================
+  FIN DU BLOC MÉTADONNÉES
+========================================================================

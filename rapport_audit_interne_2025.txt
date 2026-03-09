@@ -1,0 +1,97 @@
+NEXACORE TECHNOLOGIES
+RAPPORT D'AUDIT INTERNE — EXERCICE 2025
+Classification : CONFIDENTIEL
+Cabinet : Deloitte France + Équipe Audit Interne NexaCore
+Responsable Audit Interne : Isabelle Renard
+Date de remise : 20/01/2026
+
+=== 1. PÉRIMÈTRE DE L'AUDIT ===
+Entités auditées : NexaCore Technologies SA, NexaCore Cloud SAS, NexaCore APAC Pte Ltd
+Période : 01/01/2025 — 31/12/2025
+Jours d'audit : 47 jours
+Équipe : 3 auditeurs internes + 4 auditeurs Deloitte
+
+=== 2. CONCLUSIONS PRINCIPALES ===
+
+2.1 CONTRÔLES FINANCIERS — Note : B+ (Satisfaisant)
+- Séparation des fonctions : conforme
+- Validation des engagements : 2 anomalies détectées (< 50K EUR, non significatives)
+- Réconciliation bancaire : délai moyen 2,3 jours (objectif 1 jour)
+- POINT D'ATTENTION : 3 paiements fournisseurs sans double validation (total 127 400 EUR)
+  Fournisseurs concernés : TechServ SARL, DataLab GmbH, CloudOps Ltd
+  Responsable : Sophie Marchand (validation manuelle contournée - congé maladie)
+
+2.2 CONTRÔLES IT & CYBERSÉCURITÉ — Note : C (À améliorer)
+- Gestion des accès : 23 comptes actifs d'ex-employés détectés (départ > 3 mois)
+  CRITIQUE : 4 comptes avec accès admin encore actifs
+  Employés concernés : Thomas Leroy (parti 03/2025), Ana Pereira (parti 05/2025),
+  Kevin Blanchard (parti 07/2025), Fatima Ouali (partie 09/2025)
+- Politique de mot de passe : 34% des comptes non conformes (rotation < 90 jours)
+- Sauvegardes : 2 incidents de sauvegarde non testée (serveurs BDX-04, LYN-02)
+- Logs de sécurité : rétention 45 jours vs politique 90 jours (serveurs legacy)
+
+2.3 CONTRÔLES OPÉRATIONNELS — Note : B (Bien)
+- Gestion des contrats clients : conforme
+- Processus delivery : SLA respectés à 94,2% (objectif 95%)
+- Gestion des sous-traitants : 1 sous-traitant sans NDA à jour (DataPro Romania SRL)
+
+=== 3. RECOMMANDATIONS PRIORITAIRES ===
+R1 [URGENT] Désactiver les 4 comptes admin d'ex-employés sous 48h
+R2 [URGENT] Mettre en place double validation systématique tous paiements > 10K EUR
+R3 [30 JOURS] Régulariser accès 23 comptes dormants
+R4 [60 JOURS] Mettre à niveau politique mots de passe + MFA obligatoire
+R5 [90 JOURS] Étendre rétention logs à 90 jours sur tous les serveurs
+
+=== 4. RÉPONSE DE LA DIRECTION ===
+Marc Delacroix : "Recommandations R1 et R2 prises en charge immédiatement.
+Plan d'action R3-R5 sous responsabilité Nadia Fontaine (RSSI) pour le 31/03/2026"
+
+Signé : Marc Delacroix (CEO) — 24/01/2026
+
+========================================================================
+  BLOC MÉTADONNÉES NEXACORE — IAM v2.4 — CONFIDENTIEL
+========================================================================
+
+── IDENTIFICATION ─────────────────────────────────────────────────────
+  ID              : FIC-005
+  Nom             : rapport_audit_interne_2025.txt
+  Chemin          : Finance/Audit/rapport_audit_interne_2025.txt
+  Classification  : CONFIDENTIEL
+  Département     : Finance
+  Format          : TXT
+  Taille          : 5620 octets
+  Version         : v1.0-FINAL
+  Nb consultations: 23
+  Nb télécharg.   : 4
+
+── CRÉATION & MODIFICATION ────────────────────────────────────────────
+  Créé par        : Isabelle Renard (Audit Interne)
+  Email           : i.renard@nexacore.com
+  Date création   : 2026-01-18T09:00:00Z
+  Dernière modif  : 2026-01-20T16:00:00Z par isabelle.renard (NXC-EXT-01)
+  Tags            : audit, conformite, 2025, deloitte, securite
+
+── AYANTS DROIT & AUTORISATIONS ───────────────────────────────────────
+  Marc Delacroix (CEO)
+  Pierre Aumont (DAF)
+  Nadia Fontaine (RSSI)
+  Lucas Bernard (SOC Lead)
+
+── HISTORIQUE DES VERSIONS ────────────────────────────────────────────
+  v1.0-FINAL — historique détaillé non disponible
+
+── LOGS D'ACCÈS (SIEM Splunk) ─────────────────────────────────────────
+  2026-01-08T10:14:22Z | READ     | nadia.fontaine (NXC-006)                 | 10.0.12.91         | Paris HQ
+  2026-01-10T09:12:44Z | READ     | lucas.bernard (NXC-017)                  | 10.0.12.92         | Paris HQ
+
+── CANAUX DE PARTAGE & DIFFUSION ──────────────────────────────────────
+  2026-01-20 | Email interne
+  De : Isabelle Renard (Audit Interne) → Marc Delacroix (CEO), Pierre Aumont (DAF)
+  Objet : Remise rapport audit interne 2025 — FINAL
+
+  2026-01-21 | Teams
+  De : Pierre Aumont (DAF) → Nadia Fontaine (RSSI)
+
+========================================================================
+  FIN DU BLOC MÉTADONNÉES
+========================================================================
